@@ -1,0 +1,13 @@
+{
+  "name": "free-ai-image-guide",
+  "version": "1.0.0",
+  "description": "Beginner manual and static HTML site on free AI image generators for book covers and marketing, by Asdale Dynamics, LLC",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
